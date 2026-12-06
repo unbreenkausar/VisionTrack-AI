@@ -93,7 +93,7 @@ The pipeline chains three models together instead of one:
 <td width="50%" valign="top">
 
 ### 🛠️ Engineering
-- Works on **pre-recorded video files** or a **live webcam/RTSP stream**
+- Works on **pre-recorded video files** and a **live webcam/RTSP stream**
 - Modular design — swap detector, ReID encoder, or tracker independently
 - Output video export (`.mp4`) with all overlays baked in
 - Fully **retrainable**: notebook included to fine-tune the mask/glasses model on your own data
