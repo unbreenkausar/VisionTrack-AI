@@ -36,7 +36,7 @@
 
 ## 📖 Overview
 
-**CrowdVision Analyzer** is an end-to-end computer vision pipeline that watches a video feed — a file or a live camera — and answers three questions about every person in frame, continuously:
+**Vision Track Ai** is an end-to-end computer vision pipeline that watches a video feed — a file or a live camera — and answers three questions about every person in frame, continuously:
 
 - **Who is who?** Each person is detected and assigned a persistent, unique ID even as they move, overlap, or leave and re-enter the frame.
 - **How many people are here right now?** A live running count of everyone currently tracked.
